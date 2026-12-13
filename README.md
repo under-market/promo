@@ -1,0 +1,2 @@
+# promo
+Link promo affiliate.
